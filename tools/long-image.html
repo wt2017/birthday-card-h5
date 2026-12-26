@@ -154,6 +154,13 @@ p{ margin:0; text-align:center; }
   border-radius:inherit;
   background:linear-gradient(165deg,#e4eef9,#cbdbee);
 }
+.portrait-photo{
+  position:absolute; inset:0; z-index:2;
+  width:100%; height:100%;
+  object-fit:cover;
+  object-position:center 46%;
+  display:block;
+}
 .portrait-fallback{
   position:absolute; inset:0; z-index:1;
   display:flex; flex-direction:column; align-items:center; justify-content:center;
@@ -527,6 +534,7 @@ p{ margin:0; text-align:center; }
       <div class="portrait-halo"></div>
       <div class="portrait-frame">
         <div class="portrait-inner">
+          <img class="portrait-photo" src="../Photo-Melody.jpg" alt="游乐媛 · 十六岁">
           <div class="portrait-fallback">
             <span class="fallback-mark">媛</span>
             <span class="fallback-text">她的十六岁</span>
